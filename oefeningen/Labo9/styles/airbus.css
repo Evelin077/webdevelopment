@@ -6,7 +6,7 @@ body {
 }
 
 header {
-    background-image: url(../images/images_airbus/bgsky3.jpg);
+    background-image: url("../images/images_airbus/bgsky3.jpg");
     background-size: cover, 200px;
     text-align: center;
     color: darkblue;
